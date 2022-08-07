@@ -42,7 +42,7 @@ The name `httpClient` given in the above setup is provided to [WebDataRetriever]
 }
 ```
 
-It is also possible to use other options to configure `IHttpClientFactory` service. If you configure your `IHttpClientFactory` using basic setup, then no configuration is required. If you want to learn more about `WebDataRetriever` configuration file please follow the `Configuration` page of this wiki.
+It is also possible to use other options to configure `IHttpClientFactory` service. If you configure your `IHttpClientFactory` using basic setup, then no configuration is required. If you want to learn more about XPing365 SDK configuration please check [Configuration](https://github.com/XPing365/xping365-sdk/wiki/Configuration) page of this wiki.
 
 Once all above is configured the full setup looks like this
 
