@@ -101,3 +101,19 @@ public class MainMenu
 ```
 
 In this example all the `XPathAttribute` properties are relative to the `XPathAttribute` property declared in `HomePage` class for this type.
+
+## Web-page verification
+
+Once the library is setup and web-page classes are declared we fetch the content of the web-page and pupulate the declared class with it based on the `XPathAttribute` decorated in public properties. First we should get the [IWebDataRetriever](https://github.com/XPing365/xping365-sdk/blob/main/src/XPing365.Core/IWebDataRetriever.cs) service, i.e.
+
+```c#
+var webDataRetriever = host.Services.GetRequiredService<IWebDataRetriever>();
+```
+
+Next we use [IWebDataRetriever](https://github.com/XPing365/xping365-sdk/blob/main/src/XPing365.Core/IWebDataRetriever.cs) API to fetch the content and populate our class as follows:
+
+```c#
+HomePage? homePage = await webDataRetriever.GetFromHtmlAsync<HomePage>("/home.html");
+```
+
+Finally we write tests against the retrieved `HomePage` class. Please refer to the `Samples` folder in this repository to check how such tests can be implemented.
